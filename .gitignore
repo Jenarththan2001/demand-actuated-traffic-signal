@@ -1,0 +1,11 @@
+# Large media lives on Google Drive, linked from the README
+videos/
+*.MOV
+*.mp4
+# Local-only material
+docs-private/
+private-photos/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
